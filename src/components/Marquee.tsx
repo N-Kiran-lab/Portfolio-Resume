@@ -1,10 +1,10 @@
 const words = [
-  "Full-Stack Development",
-  "React & TypeScript",
-  "System Design",
-  "API Architecture",
-  "Cloud & DevOps",
-  "Clean Code",
+  "Data Analysis",
+  "Dashboard Design",
+  "Workflow Automation",
+  "KPI Reporting",
+  "Process Optimization",
+  "Stakeholder Management",
 ];
 
 export default function Marquee() {

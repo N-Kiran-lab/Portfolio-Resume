@@ -1,103 +1,117 @@
 export const profile = {
-  name: "Kiran N",
-  role: "Software Engineer",
-  tagline: "I build fast, thoughtful software — from backend systems to the pixels you tap.",
-  location: "Based in India · Open to remote",
+  name: "N Kiran",
+  role: "Data Analyst",
+  tagline: "I turn messy operational data into dashboards, automation, and decisions leadership can act on.",
+  location: "Bagalur, Tamil Nadu, India",
   email: "kirankandaalam@gmail.com",
   resumeUrl: "#",
   socials: [
-    { label: "GitHub", href: "https://github.com/" },
-    { label: "LinkedIn", href: "https://linkedin.com/" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/n-kiran81b9ba2ab" },
     { label: "Email", href: "mailto:kirankandaalam@gmail.com" },
   ],
 };
 
 export const about = {
   paragraphs: [
-    "I'm a software engineer who enjoys turning ambiguous problems into clean, reliable systems. My work spans full-stack web apps, APIs, and the occasional obsession with developer tooling.",
-    "I care about craftsmanship — code that reads well, ships confidently, and holds up under real usage. When I'm not building, I'm usually reading about distributed systems or tinkering with side projects.",
+    "I analyze and evaluate large operational datasets — across attendance, LMS, and stakeholder workflows — to assess performance and outcomes. My focus is data accuracy, process optimization, and impact analysis.",
+    "Hands-on experience building dashboards and automated reports that turn raw operational data into clear, actionable insight for management and cross-functional teams.",
   ],
   stats: [
-    { value: "3+", label: "Years building software" },
-    { value: "15+", label: "Projects shipped" },
-    { value: "5", label: "Languages used daily" },
+    { value: "1.7", label: "Years in operations & reporting" },
+    { value: "20K+", label: "Learner records managed" },
+    { value: "90%", label: "Avg. manual effort reduced" },
   ],
 };
 
 export const skills = [
   {
-    group: "Languages",
-    items: ["TypeScript", "JavaScript", "Python", "Java", "SQL"],
+    group: "Reporting & Dashboards",
+    items: ["Excel & Google Sheets", "Google Slides", "Dashboard Design", "Data Validation"],
   },
   {
-    group: "Frontend",
-    items: ["React", "Next.js", "Tailwind CSS", "Redux", "Vite"],
+    group: "Analysis",
+    items: ["KPI & Performance Analysis", "Impact Analysis", "Data Cleaning & Transformation"],
   },
   {
-    group: "Backend",
-    items: ["Node.js", "Express", "REST APIs", "GraphQL", "PostgreSQL"],
+    group: "Automation",
+    items: ["Workflow Automation", "Mail Merge & Templates", "Process Optimization"],
   },
   {
-    group: "Tools & Cloud",
-    items: ["Git", "Docker", "AWS", "CI/CD", "Linux"],
+    group: "Collaboration",
+    items: ["Stakeholder Alignment", "Cross-Functional Collaboration", "Key Account Coordination"],
   },
 ];
 
 export const projects = [
   {
-    title: "Realtime Analytics Dashboard",
+    title: "CSAT Dashboard — Engagement",
     description:
-      "A live dashboard for tracking product metrics with sub-second updates, built on a WebSocket pipeline and a component library designed for dense data.",
-    tags: ["React", "Node.js", "WebSockets", "PostgreSQL"],
+      "Built a live CSAT dashboard consolidating 70,000+ participant responses, reducing manual reporting effort by 95% and enabling real-time leadership insights.",
+    tags: ["Dashboards", "CSAT", "Automation"],
     href: "#",
     number: "01",
   },
   {
-    title: "Task Flow — Team Planner",
+    title: "Delivery Dashboard — Performance",
     description:
-      "A drag-and-drop project planner with keyboard-first navigation, optimistic updates, and offline support via a local-first sync engine.",
-    tags: ["Next.js", "TypeScript", "IndexedDB"],
+      "Developed a CEO-level dashboard covering 150+ training programs, cutting manual reporting by 90% and supporting data-driven capacity planning.",
+    tags: ["Dashboards", "KPIs", "Capacity Planning"],
     href: "#",
     number: "02",
   },
   {
-    title: "DevTools CLI",
+    title: "Cohort & Individual Training Reports",
     description:
-      "An opinionated CLI that scaffolds services, wires CI, and enforces team conventions — cut new-service setup time from a day to minutes.",
-    tags: ["Python", "CLI", "Automation"],
+      "Delivered cohort and individual reports for 20+ batches across multiple departments and programs, reducing report preparation time by 50% through automation.",
+    tags: ["Reporting", "Automation"],
     href: "#",
     number: "03",
   },
   {
-    title: "API Gateway Service",
+    title: "Email Evaluator",
     description:
-      "A lightweight gateway handling auth, rate limiting, and request routing for a microservices backend serving thousands of daily requests.",
-    tags: ["Java", "Spring Boot", "Docker"],
+      "Automated CEFR-based evaluation for 1,000+ emails per batch, reducing assessment turnaround time by 90% with consistent, standardized scoring and humanized feedback.",
+    tags: ["Automation", "Evaluation", "CEFR"],
     href: "#",
     number: "04",
+  },
+  {
+    title: "Internal File Overview",
+    description:
+      "Centralized operational data for 20,000+ participants across multiple batches, reducing manual performance tracking and reporting effort by 90% through formulas.",
+    tags: ["Data Cleaning", "Formulas"],
+    href: "#",
+    number: "05",
+  },
+  {
+    title: "Certificate Mapping System",
+    description:
+      "Eliminated near-100% manual mapping errors in certificate generation for 200+ participants, cutting processing time from hours to minutes per batch with mail merge integration.",
+    tags: ["Mail Merge", "Automation"],
+    href: "#",
+    number: "06",
   },
 ];
 
 export const experience = [
   {
-    role: "Software Engineer",
-    company: "Current Company",
-    period: "2023 — Present",
+    role: "Data Analyst — Operations & Reporting",
+    company: "Yzerly (EdTech — Corporate Learning & Training)",
+    period: "June 2024 — December 2025",
     description:
-      "Building and maintaining core product features across the stack, mentoring new engineers, and improving deployment reliability.",
+      "Managed end-to-end delivery of 50+ corporate training programs for 20+ enterprise clients — LMS updates, attendance tracking, and pre/post-evaluation. Cleaned and transformed 20,000+ learner records into dashboards and structured reports, and automated routine reports and workflows, cutting manual effort by 90%.",
   },
   {
-    role: "Software Engineer Intern",
-    company: "Previous Company",
-    period: "2022 — 2023",
+    role: "Bachelor of Electronics and Communication Engineering",
+    company: "New Horizon College of Engineering",
+    period: "2016 — 2021",
     description:
-      "Shipped internal tooling and customer-facing features, working closely with design and product to ship fast without cutting corners.",
+      "Undergraduate degree in Electronics and Communication Engineering.",
   },
   {
-    role: "B.Tech, Computer Science",
-    company: "University",
-    period: "2019 — 2023",
-    description:
-      "Focused on data structures, systems, and software engineering fundamentals; led a student developer community on the side.",
+    role: "Pre-University Education (PCME)",
+    company: "St Francis PU College",
+    period: "2014 — 2016",
+    description: "Physics, Chemistry, Mathematics, Electronics.",
   },
 ];
