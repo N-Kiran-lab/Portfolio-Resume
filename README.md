@@ -2,6 +2,8 @@
 
 A personal portfolio site built with React, TypeScript, Vite, and Tailwind CSS.
 
+**Live:** https://n-kiran-lab.github.io/Portfolio-Resume/
+
 ## Stack
 
 - [Vite](https://vite.dev) + React + TypeScript
