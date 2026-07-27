@@ -3,7 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches:
-      - claude/portfolio-modernize-13ejwr
+      - claude/portfolio-website-creation-5seg31
   workflow_dispatch:
 
 permissions:
