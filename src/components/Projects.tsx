@@ -1,41 +1,81 @@
 import { projects } from "../data/content";
 import Badge from "./Badge";
 import Reveal from "./Reveal";
-import { ArrowUpRight } from "lucide-react";
+import {
+  ArrowUpRight,
+  BarChart3,
+  TrendingUp,
+  FileText,
+  MailCheck,
+  Database,
+  BadgeCheck,
+  type LucideIcon,
+} from "lucide-react";
+
+const iconMap: Record<string, LucideIcon> = {
+  "bar-chart-3": BarChart3,
+  "trending-up": TrendingUp,
+  "file-text": FileText,
+  "mail-check": MailCheck,
+  database: Database,
+  "badge-check": BadgeCheck,
+};
 
 export default function Projects() {
   return (
     <section id="work" className="mx-auto max-w-6xl px-6 py-28">
       <Reveal>
-        <Badge plain="Selected " accent="Projects" />
+        <Badge plain="Notable " accent="Projects" />
       </Reveal>
 
-      <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
-        {projects.map((p, i) => (
-          <Reveal key={p.title} delay={i * 0.06}>
-            <a
-              href={p.href}
-              className="group flex h-full flex-col rounded-2xl border border-line bg-surface/50 p-6 transition-colors hover:border-amber/50"
-            >
-              <div className="flex items-start justify-between gap-4">
-                <h3 className="font-display text-xl font-bold tracking-tight text-fg transition-colors group-hover:text-amber">
-                  {p.title}
-                </h3>
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-line transition-all group-hover:border-amber group-hover:bg-amber group-hover:text-ink">
-                  <ArrowUpRight className="h-4 w-4" />
-                </span>
-              </div>
-              <p className="mt-3 flex-1 text-muted">{p.description}</p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {p.tags.map((t) => (
-                  <span key={t} className="rounded-full border border-line px-3 py-1 text-xs text-muted">
-                    {t}
+      <div className="mt-14 space-y-24">
+        {projects.map((p, i) => {
+          const Icon = iconMap[p.icon];
+          return (
+            <Reveal key={p.title} delay={i * 0.04}>
+              <article>
+                <div className="flex flex-wrap items-start gap-4 sm:gap-6">
+                  <span className="font-display text-5xl font-extrabold text-fg sm:text-6xl">
+                    {p.index}
                   </span>
-                ))}
-              </div>
-            </a>
-          </Reveal>
-        ))}
+                  <h3 className="mt-1 font-display text-2xl font-extrabold uppercase leading-tight tracking-tight text-amber sm:text-4xl">
+                    {p.title}
+                  </h3>
+                </div>
+
+                <div className="mt-8 flex h-56 items-center justify-center rounded-2xl border border-line bg-gradient-to-br from-surface-2 to-ink sm:h-72">
+                  {Icon && <Icon className="h-16 w-16 text-amber/70" strokeWidth={1.5} />}
+                </div>
+
+                <p className="mt-6 max-w-3xl text-lg leading-relaxed text-fg/90">
+                  {p.descriptionParts.map((part, j) => (
+                    <span key={j} className={part.accent ? "font-semibold text-amber" : ""}>
+                      {part.text}
+                    </span>
+                  ))}
+                </p>
+
+                <div className="mt-6 flex flex-wrap items-center gap-3">
+                  {p.tags.map((t) => (
+                    <span
+                      key={t}
+                      className="rounded-full border-2 border-amber/70 px-5 py-2 font-display text-sm font-semibold text-amber"
+                    >
+                      {t}
+                    </span>
+                  ))}
+                  <a
+                    href={p.href}
+                    className="ml-auto flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-line transition-all hover:border-amber hover:bg-amber hover:text-ink"
+                    aria-label={`View details: ${p.title}`}
+                  >
+                    <ArrowUpRight className="h-5 w-5" />
+                  </a>
+                </div>
+              </article>
+            </Reveal>
+          );
+        })}
       </div>
     </section>
   );

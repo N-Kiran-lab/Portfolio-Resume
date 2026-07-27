@@ -134,46 +134,97 @@ export const background = {
   ],
 };
 
-export const projects = [
+type DescPart = { text: string; accent?: boolean };
+
+export const projects: {
+  index: string;
+  title: string;
+  icon: string;
+  descriptionParts: DescPart[];
+  tags: string[];
+  href: string;
+}[] = [
   {
+    index: "01",
     title: "CSAT Dashboard — Engagement",
-    description:
-      "Built a live CSAT dashboard consolidating 70,000+ participant responses, reducing manual reporting effort by 95% and enabling real-time leadership insights.",
+    icon: "bar-chart-3",
+    descriptionParts: [
+      { text: "Built a live CSAT dashboard consolidating " },
+      { text: "70,000+ participant responses", accent: true },
+      { text: ", " },
+      { text: "reducing manual reporting effort by 95%", accent: true },
+      { text: " and enabling real-time leadership insights." },
+    ],
     tags: ["Dashboards", "CSAT", "Automation"],
     href: "#",
   },
   {
+    index: "02",
     title: "Delivery Dashboard — Performance",
-    description:
-      "Developed a CEO-level dashboard covering 150+ training programs, cutting manual reporting by 90% and supporting data-driven capacity planning.",
+    icon: "trending-up",
+    descriptionParts: [
+      { text: "Developed a CEO-level dashboard covering " },
+      { text: "150+ training programs", accent: true },
+      { text: ", " },
+      { text: "cutting manual reporting by 90%", accent: true },
+      { text: " and supporting data-driven capacity planning." },
+    ],
     tags: ["Dashboards", "KPIs", "Capacity Planning"],
     href: "#",
   },
   {
+    index: "03",
     title: "Cohort & Individual Training Reports",
-    description:
-      "Delivered cohort and individual reports for 20+ batches across multiple departments and programs, reducing report preparation time by 50% through automation.",
+    icon: "file-text",
+    descriptionParts: [
+      { text: "Delivered cohort and individual reports for " },
+      { text: "20+ batches", accent: true },
+      { text: " across multiple departments and programs, " },
+      { text: "reducing report preparation time by 50%", accent: true },
+      { text: " through automation." },
+    ],
     tags: ["Reporting", "Automation"],
     href: "#",
   },
   {
+    index: "04",
     title: "Email Evaluator",
-    description:
-      "Automated CEFR-based evaluation for 1,000+ emails per batch, reducing assessment turnaround time by 90% with consistent, standardized scoring and humanized feedback.",
+    icon: "mail-check",
+    descriptionParts: [
+      { text: "Automated CEFR-based evaluation for " },
+      { text: "1,000+ emails per batch", accent: true },
+      { text: ", " },
+      { text: "reducing assessment turnaround time by 90%", accent: true },
+      { text: " with consistent, standardized scoring and humanized feedback." },
+    ],
     tags: ["Automation", "Evaluation", "CEFR"],
     href: "#",
   },
   {
+    index: "05",
     title: "Internal File Overview",
-    description:
-      "Centralized operational data for 20,000+ participants across multiple batches, reducing manual performance tracking and reporting effort by 90% through formulas.",
+    icon: "database",
+    descriptionParts: [
+      { text: "Centralized operational data for " },
+      { text: "20,000+ participants", accent: true },
+      { text: " across multiple batches, " },
+      { text: "reducing manual performance tracking and reporting effort by 90%", accent: true },
+      { text: " through formulas." },
+    ],
     tags: ["Data Cleaning", "Formulas"],
     href: "#",
   },
   {
+    index: "06",
     title: "Certificate Mapping System",
-    description:
-      "Eliminated near-100% manual mapping errors in certificate generation for 200+ participants, cutting processing time from hours to minutes per batch with mail merge integration.",
+    icon: "badge-check",
+    descriptionParts: [
+      { text: "Eliminated near-100% manual mapping errors in certificate generation for " },
+      { text: "200+ participants", accent: true },
+      { text: ", " },
+      { text: "cutting processing time from hours to minutes per batch", accent: true },
+      { text: " with mail merge integration." },
+    ],
     tags: ["Mail Merge", "Automation"],
     href: "#",
   },
