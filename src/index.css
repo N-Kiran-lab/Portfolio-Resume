@@ -1,20 +1,19 @@
-@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Baloo+2:wght@500;600;700&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Space Grotesk", ui-sans-serif, sans-serif;
+  --font-display: "Poppins", ui-sans-serif, sans-serif;
   --font-sans: "Inter", ui-sans-serif, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-script: "Baloo 2", ui-rounded, sans-serif;
 
-  --color-ink: #05050a;
-  --color-surface: #0b0b14;
-  --color-surface-2: #12121e;
-  --color-line: #23232f;
-  --color-muted: #8b8b9e;
-  --color-fg: #f2f2f7;
-  --color-lime: #d4ff5f;
-  --color-violet: #a78bfa;
-  --color-cyan: #5eead4;
+  --color-ink: #08081f;
+  --color-surface: #0d0d2b;
+  --color-surface-2: #12123a;
+  --color-line: #26264f;
+  --color-muted: #9797b8;
+  --color-fg: #f5f5fb;
+  --color-amber: #ffb703;
+  --color-amber-dim: #cc9202;
 }
 
 * {
@@ -36,7 +35,7 @@ body {
 }
 
 ::selection {
-  background: var(--color-lime);
+  background: var(--color-amber);
   color: var(--color-ink);
 }
 
@@ -54,40 +53,11 @@ body {
   background: var(--color-muted);
 }
 
-.text-outline {
-  -webkit-text-stroke: 1px var(--color-line);
-  color: transparent;
-}
-
-.noise {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
-}
-
 .grid-bg {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
   background-size: 56px 56px;
-}
-
-@keyframes marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-.animate-marquee {
-  animation: marquee 28s linear infinite;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0) rotate(0deg); }
-  50% { transform: translateY(-14px) rotate(2deg); }
-}
-.animate-float {
-  animation: float 7s ease-in-out infinite;
 }
 
 @keyframes blob {
@@ -96,5 +66,13 @@ body {
   66% { transform: translate(-20px, 20px) scale(0.9); }
 }
 .animate-blob {
-  animation: blob 16s ease-in-out infinite;
+  animation: blob 18s ease-in-out infinite;
+}
+
+@keyframes bounce-down {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+.animate-bounce-down {
+  animation: bounce-down 1.8s ease-in-out infinite;
 }

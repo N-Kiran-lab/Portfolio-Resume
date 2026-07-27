@@ -1,37 +1,58 @@
 import { profile } from "../data/content";
-import { ArrowUpRight } from "lucide-react";
+import Badge from "./Badge";
+import Reveal from "./Reveal";
+import { Mail, Link2 } from "lucide-react";
 
 export default function Contact() {
   return (
     <section id="contact" className="mx-auto max-w-6xl px-6 py-28">
-      <div className="rounded-3xl border border-line bg-surface/50 px-8 py-16 text-center sm:px-16">
-        <p className="mb-4 font-mono text-xs uppercase tracking-[0.2em] text-lime">
-          05 / Get in touch
-        </p>
-        <h2 className="font-display text-5xl font-medium tracking-tight sm:text-7xl">
-          Let's build something
-          <br />
-          worth shipping.
-        </h2>
-        <p className="mx-auto mt-6 max-w-lg text-lg text-muted">
-          Have a role, a project, or just want to say hi? My inbox is always open.
-        </p>
+      <Reveal>
+        <Badge plain="Contact " accent="Info" />
+      </Reveal>
 
-        <a
-          href={`mailto:${profile.email}`}
-          className="group mt-10 inline-flex items-center gap-3 rounded-full bg-lime px-8 py-4 text-lg font-medium text-ink transition-transform hover:-translate-y-0.5"
-        >
-          {profile.email}
-          <ArrowUpRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-        </a>
+      <div className="mt-12 grid grid-cols-1 items-center gap-14 lg:grid-cols-2">
+        <Reveal>
+          <h2 className="font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-6xl">
+            Let&apos;s <span className="text-amber">connect</span> and
+            <br />
+            work <span className="text-amber">together</span>!
+          </h2>
+        </Reveal>
 
-        <div className="mt-10 flex items-center justify-center gap-6 font-mono text-sm text-muted">
-          {profile.socials.map((s) => (
-            <a key={s.label} href={s.href} className="transition-colors hover:text-fg">
-              {s.label}
-            </a>
-          ))}
-        </div>
+        <Reveal delay={0.1}>
+          <div className="space-y-8">
+            <div className="flex items-center justify-between gap-4">
+              <div>
+                <p className="text-sm text-muted">E-mail</p>
+                <a href={`mailto:${profile.email}`} className="font-display text-lg font-semibold underline decoration-line underline-offset-4 hover:text-amber">
+                  {profile.email}
+                </a>
+              </div>
+              <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-line">
+                <Mail className="h-6 w-6" />
+              </span>
+            </div>
+
+            {profile.socials
+              .filter((s) => s.icon === "linkedin")
+              .map((s) => (
+                <div key={s.label} className="flex items-center justify-between gap-4">
+                  <div>
+                    <p className="text-sm text-muted">LinkedIn</p>
+                    <a
+                      href={s.href}
+                      className="font-display text-lg font-semibold underline decoration-line underline-offset-4 hover:text-amber"
+                    >
+                      {s.href.replace("https://www.", "")}
+                    </a>
+                  </div>
+                  <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-line">
+                    <Link2 className="h-6 w-6" />
+                  </span>
+                </div>
+              ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );
